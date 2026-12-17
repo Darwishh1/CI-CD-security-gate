@@ -1,0 +1,8 @@
+# PLANTED VULN-5: these versions are deliberately old and have known CVEs.
+#   Flask 2.2.4     CVE-2023-30861 (session cookie leak via caching proxy), fixed in 2.2.5
+#   Werkzeug 2.2.3  CVE-2023-46136, CVE-2024-34069 and others, fixed in later 2.x/3.x
+#   Jinja2 3.1.2    CVE-2024-22195, CVE-2024-34064 (XSS via xmlattr), fixed in 3.1.4
+# Trivy (Phase 2) should flag all three. Dependabot (Phase 6) should offer upgrades.
+Flask==2.2.4
+Werkzeug==2.2.3
+Jinja2==3.1.2
